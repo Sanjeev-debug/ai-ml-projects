@@ -1,0 +1,15 @@
+# Jupyter
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
+
+Deep_learning/CNN/data/
+Deep_learning/RNN/IMDB Dataset.csv
+Deep_learning/Transformer_project/saved_summary_model/
+*.safetensors
